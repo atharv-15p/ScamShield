@@ -2,6 +2,8 @@
 
 # ScamShield for Android
 
+[![Android 8+](docs/badges/android.svg)](ScamShield/app/build.gradle.kts) [![Kotlin](docs/badges/kotlin.svg)](ScamShield/gradle/libs.versions.toml) [![Java 17](docs/badges/java.svg)](ScamShield/app/build.gradle.kts) [![Jetpack Compose](docs/badges/compose.svg)](ScamShield/app/src/main/java/com/theunstoppables/scamshield/ui/) [![Room with SQLite](docs/badges/room.svg)](ScamShield/app/src/main/java/com/theunstoppables/scamshield/data/) [![Vosk offline speech recognition](docs/badges/vosk.svg)](ScamShield/app/src/main/java/com/theunstoppables/scamshield/VoiceEngine.java) [![Node.js 24](docs/badges/node.svg)](DemoServer/server.cjs) [![Optional FastAPI service](docs/badges/fastapi.svg)](ScamShieldBackend/main.py) [![Security policy](docs/badges/security.svg)](SECURITY.md) [![MIT License](docs/badges/mit.svg)](LICENSE)
+
 [Atharv Padile](https://github.com/atharv-15p) 
 
 What should happen when someone claiming to be from a bank asks for a one-time password? ScamShield flags the request, explains why it matters and tells the listener to hang up and contact the bank independently. A reminder to keep the code private should leave the warning quiet.
@@ -173,3 +175,9 @@ The Android scanner status panel contains static availability text. Check the in
 ```
 
 Compare the seven rows with [scanners.tsv](evidence/scanners.tsv). The command compiles the shipped Kotlin analyzers and evaluates local strings without visiting links, querying URLhaus or sending SMS.
+
+## License and security
+
+ScamShield project code is available under the [MIT License](LICENSE). The bundled [Vosk models](ScamShield/app/src/main/assets/Vosk-Models.txt) retain their [Apache 2.0 license](ScamShield/app/src/main/assets/Apache-2.0.txt). Third-party dependencies retain their own licenses.
+
+See the [security policy](SECURITY.md) for private reporting instructions and demo precautions.
