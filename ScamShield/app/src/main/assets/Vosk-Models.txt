@@ -1,0 +1,1 @@
+Vosk mobile speech models by Alpha Cephei. English India 0.4, Hindi 0.22 and Telugu 0.42. Source https://alphacephei.com/vosk/models . Apache License 2.0 included in Apache-2.0.txt.

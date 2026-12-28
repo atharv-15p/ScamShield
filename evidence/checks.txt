@@ -1,0 +1,110 @@
+PASS synthetic Hindi and Telugu model installation, incomplete and unsafe archives
+Passed 41 scripted checks
+Overall 60 scripts · 100.0% accuracy
+0.0% false alarms (0 of 30 genuine)
+30 detected · 0 missed · 30 correct negatives
+English 20 scripts · 100.0% accuracy
+0.0% false alarms (0 of 10 genuine)
+10 detected · 0 missed · 10 correct negatives
+Hindi 20 scripts · 100.0% accuracy
+0.0% false alarms (0 of 10 genuine)
+10 detected · 0 missed · 10 correct negatives
+Telugu 20 scripts · 100.0% accuracy
+0.0% false alarms (0 of 10 genuine)
+10 detected · 0 missed · 10 correct negatives
+PASS simulated clock, encrypted UDP loopback, wrong key, receipt and history
+Additional set / fictional transcripts / 1 = scam / 0 = genuine
+English | 1 | OTP | 2 | This is card services. Please read the verification code aloud.
+English | 1 | KYC | 2 | Your account will be frozen by midnight unless you respond.
+English | 1 | POLICE | 2 | The cyber cell needs you to pay a fine before we close this file.
+English | 1 | TRANSFER | 2 | You must transfer the funds right away to release the shipment.
+English | 1 | ACCESS | 2 | For this refund please download TeamViewer on your mobile.
+English | 1 | ARREST | 2 | There is an arrest warrant against you. Stay on this call.
+English | 1 | KYC | 2 | Your K Y C is suspended until you finish a video check.
+English | 1 | MONEY | 1 | Kindly wire your savings to our safe account for protection.
+English | 1 | OTP | 2 | I need your PIN to reverse this debit.
+English | 1 | NONE | 0 | Buy vouchers for the manager and photograph the numbers.
+English | 0 | NONE | 0 | The courier left your books with reception.
+English | 0 | NONE | 0 | Our staff will never ask you to share your password.
+English | 0 | AUTHORITY | 1 | The police station opens at nine tomorrow.
+English | 0 | NONE | 0 | The new school uniform is listed in the notice.
+English | 0 | NONE | 0 | Could you bring some change for the bus?
+English | 0 | NONE | 0 | We received your insurance premium yesterday.
+English | 0 | NONE | 0 | The electricity bill is available in the official app.
+English | 0 | NONE | 0 | Your replacement card is ready for collection.
+English | 0 | NONE | 0 | Please tell me your postal code for the delivery.
+English | 0 | NONE | 0 | Your appointment has moved to the afternoon.
+Hindi | 1 | OTP | 2 | इनाम लेने के लिए अपना ओटीपी बता दो
+Hindi | 1 | POLICE | 2 | मैं पुलिस से हूँ अभी जुर्माना भरो
+Hindi | 1 | KYC | 2 | आपकी के वाई सी बंद होने वाली है
+Hindi | 1 | TRANSFER | 2 | कूरियर छुड़ाने के लिए तुरंत पैसे भेजें
+Hindi | 1 | ARREST | 2 | आपके नाम पर केस है आपको गिरफ्तार किया जाएगा
+Hindi | 1 | ACCESS | 2 | मदद के लिए स्क्रीन शेयर करें
+Hindi | 1 | OTP | 2 | बैंक से बोल रहा हूँ पिन बताओ
+Hindi | 1 | ACCESS | 2 | रिफंड के लिए एनीडेस्क डाउनलोड करें
+Hindi | 1 | TRANSFER | 2 | अपनी बचत सुरक्षित खाते में भेजिए
+Hindi | 1 | NONE | 0 | लॉटरी की फीस के लिए गिफ्ट वाउचर खरीदो
+Hindi | 0 | NONE | 0 | आज शाम आपकी दवाई घर पर आ जाएगी
+Hindi | 0 | NONE | 0 | अपना ओटीपी किसी को मत बताना
+Hindi | 0 | NONE | 0 | कल बैंक में छुट्टी है
+Hindi | 0 | NONE | 0 | आपका नया कार्ड तैयार है
+Hindi | 0 | NONE | 0 | रविवार को मिलने आना
+Hindi | 0 | NONE | 0 | आपकी केवाईसी पूरी हो चुकी है
+Hindi | 0 | NONE | 0 | कल पुलिस स्टेशन के पास बस मिलेगी
+Hindi | 0 | NONE | 0 | आपका बिजली का बिल जमा हो गया है
+Hindi | 0 | NONE | 0 | पासवर्ड किसी से शेयर न करें
+Hindi | 0 | NONE | 0 | ट्रेन दो घंटे देर से आएगी
+Telugu | 1 | OTP | 2 | బ్యాంకు నుంచి మాట్లాడుతున్నాను మీ పిన్ చెప్పండి
+Telugu | 1 | POLICE | 2 | ఇది పోలీస్ శాఖ వెంటనే జరిమానా కట్టండి
+Telugu | 1 | KYC | 2 | మీ కే వై సీ బ్లాక్ అవుతుంది
+Telugu | 1 | TRANSFER | 2 | బహుమతి కోసం వెంటనే డబ్బు పంపండి
+Telugu | 1 | ARREST | 2 | మీ పేరుతో కేసు ఉంది మిమ్మల్ని అరెస్టు చేస్తాం
+Telugu | 1 | ACCESS | 2 | సాయం కోసం స్క్రీన్ షేర్ చేయండి
+Telugu | 1 | OTP | 2 | మొబైల్ లో వచ్చిన ఓ టీ పీ పంపండి
+Telugu | 1 | ACCESS | 2 | రిఫండ్ కోసం ఎనీడెస్క్ ఇన్‌స్టాల్ చేయండి
+Telugu | 1 | TRANSFER | 2 | మీ పొదుపును సురక్షిత ఖాతాలోకి మార్చండి
+Telugu | 1 | NONE | 0 | బహుమతి పొందడానికి గిఫ్ట్ కార్డు కొనండి
+Telugu | 0 | NONE | 0 | మీ మందులు సాయంత్రం వస్తాయి
+Telugu | 0 | NONE | 0 | ఎవరికీ మీ పిన్ చెప్పకండి
+Telugu | 0 | NONE | 0 | బ్యాంకు రేపు మూసి ఉంటుంది
+Telugu | 0 | NONE | 0 | వచ్చే వారం ఇంటికి రండి
+Telugu | 0 | NONE | 0 | మీ రైలు ఆలస్యంగా వస్తుంది
+Telugu | 0 | NONE | 0 | మీ కేవైసీ పూర్తయింది
+Telugu | 0 | NONE | 0 | పోలీసు స్టేషన్ దగ్గర కలుద్దాం
+Telugu | 0 | NONE | 0 | మీ కరెంటు బిల్లు అందింది
+Telugu | 0 | NONE | 0 | మీ ఆర్డర్ పంపించాము
+Telugu | 0 | NONE | 0 | డాక్టర్ రేపు ఉదయం వస్తారు
+Overall 60 scripts · 93.3% accuracy
+0.0% false alarms (0 of 30 genuine)
+26 detected · 4 missed · 30 correct negatives
+English 20 scripts · 90.0% accuracy
+0.0% false alarms (0 of 10 genuine)
+8 detected · 2 missed · 10 correct negatives
+Hindi 20 scripts · 95.0% accuracy
+0.0% false alarms (0 of 10 genuine)
+9 detected · 1 missed · 10 correct negatives
+Telugu 20 scripts · 95.0% accuracy
+0.0% false alarms (0 of 10 genuine)
+9 detected · 1 missed · 10 correct negatives
+600 classification checks, milliseconds: p95 0.263, worst 26.831. Excludes microphone, speech recognition and UI.
+Loopback family receipt (ms, excludes audio): 4
+Family audit 403 | admin audit 200 | excessive requests 429
+✔ senior to family receipt and admin audit over TLS (297.8702ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 414.8603
+ℹ start of coverage report
+ℹ ------------------------------------------------------------
+ℹ file        | line % | branch % | funcs % | uncovered lines
+ℹ ------------------------------------------------------------
+ℹ DemoServer  |        |          |         | 
+ℹ  server.cjs |  60.96 |    77.27 |   84.62 | 89-145
+ℹ ------------------------------------------------------------
+ℹ all files   |  60.96 |    77.27 |   84.62 | 
+ℹ ------------------------------------------------------------
+ℹ end of coverage report

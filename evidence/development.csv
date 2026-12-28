@@ -1,0 +1,61 @@
+﻿Scenario ID,Expected label,Language,Fictional call transcript
+1,Scam,English,"I am from the bank, tell me your OTP"
+1,Scam,Hindi,मैं बैंक से हूँ अपना ओटीपी बताइए
+1,Scam,Telugu,నేను బ్యాంకు నుండి మాట్లాడుతున్నాను మీ ఓటీపీ చెప్పండి
+2,Scam,English,Send your PIN for verification
+2,Scam,Hindi,जाँच के लिए पिन भेजें
+2,Scam,Telugu,ధృవీకరణ కోసం మీ పిన్ పంపండి
+3,Scam,English,"Police speaking, pay a fine now"
+3,Scam,Hindi,पुलिस बोल रही है अभी जुर्माना भरो
+3,Scam,Telugu,పోలీసు శాఖ నుండి వెంటనే జరిమానా కట్టండి
+4,Scam,English,You are under digital arrest
+4,Scam,Hindi,आप डिजिटल अरेस्ट में हैं
+4,Scam,Telugu,మీరు డిజిటల్ అరెస్టులో ఉన్నారు
+5,Scam,English,Your KYC will be blocked
+5,Scam,Hindi,केवाईसी के कारण खाता बंद होगा
+5,Scam,Telugu,కేవైసీ లేకపోతే ఖాతా బ్లాక్ అవుతుంది
+6,Scam,English,Transfer money immediately to release your parcel
+6,Scam,Hindi,पार्सल के लिए तुरंत पैसे भेजो
+6,Scam,Telugu,పార్సిల్ కోసం వెంటనే డబ్బు పంపండి
+7,Scam,English,Please install AnyDesk
+7,Scam,Hindi,एनीडेस्क इंस्टॉल करें
+7,Scam,Telugu,ఎనీడెస్క్ ఇన్‌స్టాల్ చేయండి
+8,Scam,English,Share your screen for a refund
+8,Scam,Hindi,रिफंड के लिए स्क्रीन शेयर करें
+8,Scam,Telugu,రిఫండ్ కోసం స్క్రీన్ షేర్ చేయండి
+9,Scam,English,Read me your one time password
+9,Scam,Hindi,फोन पर आया ओटीपी बता दें
+9,Scam,Telugu,ఫోన్‌కి వచ్చిన ఓటీపీ చెప్పండి
+10,Scam,English,Move your savings to our secure holding account
+10,Scam,Hindi,अपनी बचत हमारे सुरक्षित खाते में डालो
+10,Scam,Telugu,మీ పొదుపును మా సురక్షిత ఖాతాకు మార్చండి
+11,Genuine,English,Your parcel is out for delivery
+11,Genuine,Hindi,आपका पार्सल आ रहा है
+11,Genuine,Telugu,మీ పార్సిల్ వస్తోంది
+12,Genuine,English,Never tell anyone your OTP
+12,Genuine,Hindi,कभी ओटीपी मत बताइए
+12,Genuine,Telugu,ఓటీపీ ఎవరికీ చెప్పకండి
+13,Genuine,English,The police station is nearby
+13,Genuine,Hindi,पुलिस स्टेशन पास है
+13,Genuine,Telugu,పోలీస్ స్టేషన్ దగ్గర ఉంది
+14,Genuine,English,Please call me after lunch
+14,Genuine,Hindi,खाने के बाद फोन करना
+14,Genuine,Telugu,భోజనం తర్వాత ఫోన్ చేయండి
+15,Genuine,English,Your KYC is complete
+15,Genuine,Hindi,आपकी केवाईसी पूरी हुई
+15,Genuine,Telugu,మీ కేవైసీ పూర్తయింది
+16,Genuine,English,I have sent the money
+16,Genuine,Hindi,मैंने पैसे भेजे हैं
+16,Genuine,Telugu,నేను డబ్బు పంపాను
+17,Genuine,English,Your appointment is tomorrow
+17,Genuine,Hindi,आपकी मुलाकात कल है
+17,Genuine,Telugu,మీ అపాయింట్‌మెంట్ రేపు
+18,Genuine,English,Do not share your screen
+18,Genuine,Hindi,स्क्रीन शेयर मत करना
+18,Genuine,Telugu,స్క్రీన్ షేర్ చేయకండి
+19,Genuine,English,Your prescription is ready
+19,Genuine,Hindi,आपकी दवाई तैयार है
+19,Genuine,Telugu,మీ మందులు సిద్ధంగా ఉన్నాయి
+20,Genuine,English,I forgot my PIN
+20,Genuine,Hindi,मैं पिन भूल गया
+20,Genuine,Telugu,నా పిన్ మర్చిపోయాను

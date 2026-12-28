@@ -1,0 +1,452 @@
+{
+  "401": [
+    "Check password or sign in again.",
+    "पासवर्ड जाँचें या फिर से लॉग इन करें।",
+    "పాస్‌వర్డ్ చూసి మళ్ళీ లాగిన్ అవ్వండి."
+  ],
+  "403": [
+    "Access denied for this role.",
+    "इस भूमिका को अनुमति नहीं है।",
+    "ఈ పాత్రకు అనుమతి లేదు."
+  ],
+  "429": [
+    "Too many requests. Wait a minute.",
+    "बहुत अधिक अनुरोध। एक मिनट रुकें।",
+    "చాలా అభ్యర్థనలు. ఒక నిమిషం వేచి ఉండండి."
+  ],
+  "brand": [
+    "ScamShield",
+    "स्कैमशील्ड",
+    "స్కామ్‌షీల్డ్"
+  ],
+  "choose": [
+    "Choose a language",
+    "भाषा चुनें",
+    "భాషను ఎంచుకోండి"
+  ],
+  "intro": [
+    "Protect a call in three steps",
+    "तीन चरणों में कॉल सुरक्षा",
+    "మూడు దశల్లో కాల్ రక్షణ"
+  ],
+  "one": [
+    "1. Place this phone near a speakerphone. Ask everyone’s permission.",
+    "1. फ़ोन को स्पीकर के पास रखें। सबकी अनुमति लें।",
+    "1. ఈ ఫోన్‌ను స్పీకర్ దగ్గర ఉంచండి. అందరి అనుమతి తీసుకోండి."
+  ],
+  "two": [
+    "2. Start listening. Watch for warnings before paying or sharing a code.",
+    "2. सुनना शुरू करें। भुगतान या कोड देने से पहले चेतावनी देखें।",
+    "2. వినడం ప్రారంభించండి. డబ్బు లేదా కోడ్ ఇవ్వకముందు హెచ్చరిక చూడండి."
+  ],
+  "three": [
+    "3. For family alerts, connect both phones to the laptop. Only a category and time are shared.",
+    "3. परिवार को सूचना के लिए दोनों फ़ोन लैपटॉप से जोड़ें। केवल श्रेणी और समय भेजे जाते हैं।",
+    "3. కుటుంబ హెచ్చరికలకు రెండు ఫోన్లను ల్యాప్‌టాప్‌కు కలపండి. రకం, సమయం మాత్రమే పంచుకుంటాం."
+  ],
+  "next": [
+    "Continue",
+    "आगे बढ़ें",
+    "కొనసాగించండి"
+  ],
+  "guide": [
+    "How to use",
+    "कैसे इस्तेमाल करें",
+    "ఎలా వాడాలి"
+  ],
+  "home": [
+    "Protection centre",
+    "सुरक्षा केंद्र",
+    "రక్షణ కేంద్రం"
+  ],
+  "practice": [
+    "Listen offline",
+    "ऑफ़लाइन सुनें",
+    "ఆఫ్‌లైన్‌లో వినండి"
+  ],
+  "shared": [
+    "Family protection • sign in",
+    "परिवार की सुरक्षा • लॉग इन",
+    "కుటుంబ రక్షణ • లాగిన్"
+  ],
+  "metrics": [
+    "Detection metrics",
+    "पहचान के आँकड़े",
+    "గుర్తింపు గణాంకాలు"
+  ],
+  "original": [
+    "Team dashboard • English",
+    "टीम डैशबोर्ड • अंग्रेज़ी",
+    "టీమ్ డాష్‌బోర్డ్ • ఇంగ్లీష్"
+  ],
+  "more": [
+    "Contacts, history, SMS, URL and Wi-Fi tools",
+    "संपर्क, इतिहास, SMS, URL और वाई-फ़ाई",
+    "పరిచయాలు, చరిత్ర, SMS, URL, వైఫై"
+  ],
+  "back": [
+    "‹  Home",
+    "‹  मुख्य पृष्ठ",
+    "‹  హోమ్"
+  ],
+  "read": [
+    "Read aloud",
+    "आवाज़ में सुनें",
+    "చదివి వినిపించు"
+  ],
+  "voiceMissing": [
+    "Install the selected offline voice in Android settings.",
+    "Android सेटिंग में चुनी हुई आवाज़ इंस्टॉल करें।",
+    "Android సెట్టింగ్‌లలో ఎంచుకున్న వాయిస్‌ను ఇన్‌స్టాల్ చేయండి."
+  ],
+  "senior": [
+    "Senior",
+    "वरिष्ठ नागरिक",
+    "వృద్ధులు"
+  ],
+  "family": [
+    "Family member",
+    "परिवार का सदस्य",
+    "కుటుంబ సభ్యుడు"
+  ],
+  "admin": [
+    "Administrator",
+    "व्यवस्थापक",
+    "నిర్వాహకుడు"
+  ],
+  "login": [
+    "Select your role",
+    "अपनी भूमिका चुनें",
+    "మీ పాత్రను ఎంచుకోండి"
+  ],
+  "ip": [
+    "Laptop Wi-Fi address",
+    "लैपटॉप वाई-फ़ाई पता",
+    "ల్యాప్‌టాప్ వైఫై చిరునామా"
+  ],
+  "pass": [
+    "Role password",
+    "भूमिका का पासवर्ड",
+    "పాత్ర పాస్‌వర్డ్"
+  ],
+  "signin": [
+    "Sign in",
+    "लॉग इन करें",
+    "లాగిన్ అవ్వండి"
+  ],
+  "logout": [
+    "Sign out",
+    "लॉग आउट",
+    "లాగ్ అవుట్"
+  ],
+  "wait": [
+    "Connecting…",
+    "कनेक्ट हो रहा है…",
+    "కనెక్ట్ అవుతోంది…"
+  ],
+  "error": [
+    "Check Wi-Fi, server and address.",
+    "वाई-फ़ाई, सर्वर और पता जाँचें।",
+    "వైఫై, సర్వర్, చిరునామా తనిఖీ చేయండి."
+  ],
+  "history": [
+    "Family alerts",
+    "परिवार की सूचनाएँ",
+    "కుటుంబ హెచ్చరికలు"
+  ],
+  "audit": [
+    "Admin audit log",
+    "व्यवस्थापक रिकॉर्ड",
+    "నిర్వాహకుని రికార్డు"
+  ],
+  "empty": [
+    "No entries yet",
+    "अभी कोई रिकॉर्ड नहीं",
+    "ఇంకా సమాచారం లేదు"
+  ],
+  "refresh": [
+    "Refresh",
+    "फिर से देखें",
+    "తాజా సమాచారం"
+  ],
+  "testRole": [
+    "Check restricted access",
+    "प्रतिबंधित पहुँच जाँचें",
+    "పరిమిత ప్రవేశం తనిఖీ"
+  ],
+  "monitor": [
+    "Live call analysis",
+    "लाइव कॉल जाँच",
+    "ప్రత్యక్ష కాల్ విశ్లేషణ"
+  ],
+  "consent": [
+    "Everyone agrees to local microphone analysis. No call audio or transcript is saved.",
+    "सबकी अनुमति है। आवाज़ की जाँच फ़ोन पर होती है। आवाज़ या बातचीत सेव नहीं होती।",
+    "అందరి అనుమతితో ఫోన్‌లోనే విశ్లేషణ. ఆడియో లేదా సంభాషణ నిల్వ చేయబడదు."
+  ],
+  "notify": [
+    "Send one high-risk category to my family automatically",
+    "परिवार को एक उच्च जोखिम सूचना अपने आप भेजें",
+    "అధిక ప్రమాద రకాన్ని కుటుంబానికి ఒకసారి స్వయంగా పంపండి"
+  ],
+  "start": [
+    "Start listening",
+    "सुनना शुरू करें",
+    "వినడం ప్రారంభించండి"
+  ],
+  "stop": [
+    "Stop listening",
+    "सुनना बंद करें",
+    "వినడం ఆపండి"
+  ],
+  "mark": [
+    "Mark cue now • start timer",
+    "संकेत अभी • समय मापें",
+    "ఇప్పుడే సంకేతం • సమయం కొలవండి"
+  ],
+  "mic": [
+    "Allow microphone access and check consent.",
+    "माइक्रोफ़ोन और सहमति की अनुमति दें।",
+    "మైక్రోఫోన్ అనుమతి, సమ్మతి ఇవ్వండి."
+  ],
+  "loading": [
+    "Preparing offline recognition…",
+    "ऑफ़लाइन पहचान तैयार हो रही है…",
+    "ఆఫ్‌లైన్ గుర్తింపు సిద్ధమవుతోంది…"
+  ],
+  "listening": [
+    "Listening • keep this screen open",
+    "सुन रहे हैं • स्क्रीन खुली रखें",
+    "వింటున్నాం • స్క్రీన్ తెరిచి ఉంచండి"
+  ],
+  "silence": [
+    "No clear words. Check the microphone and speaker volume.",
+    "शब्द साफ़ नहीं हैं। माइक्रोफ़ोन और आवाज़ जाँचें।",
+    "మాటలు స్పష్టంగా లేవు. మైక్, స్పీకర్ వాల్యూమ్ చూడండి."
+  ],
+  "regional": [
+    "All three languages are included. Keep this screen open during first setup.",
+    "हिंदी मॉडल ऐप में है। पहली बार तैयारी के दौरान यह स्क्रीन खुली रखें।",
+    "తెలుగు మోడల్ యాప్‌లో ఉంది. మొదటిసారి సిద్ధమయ్యే వరకు ఈ స్క్రీన్ తెరిచి ఉంచండి."
+  ],
+  "unavailable": [
+    "Recognition unavailable. Check microphone and offline language. Try English.",
+    "पहचान उपलब्ध नहीं। माइक्रोफ़ोन और भाषा जाँचें। अंग्रेज़ी आज़माएँ।",
+    "గుర్తింపు అందుబాటులో లేదు. మైక్, భాషను తనిఖీ చేసి ఇంగ్లీష్ ప్రయత్నించండి."
+  ],
+  "noResult": [
+    "No verdict yet",
+    "अभी कोई नतीजा नहीं",
+    "ఇంకా ఫలితం లేదు"
+  ],
+  "end": [
+    "Session ended • words cleared",
+    "सत्र समाप्त • शब्द हटाए गए",
+    "సెషన్ ముగిసింది • మాటలు తొలగించబడ్డాయి"
+  ],
+  "sent": [
+    "Server received the warning",
+    "सर्वर को चेतावनी मिली",
+    "సర్వర్ హెచ్చరిక అందుకుంది"
+  ],
+  "received": [
+    "Family device acknowledged",
+    "परिवार के फ़ोन ने पुष्टि की",
+    "కుటుంబ ఫోన్ అందుకుంది"
+  ],
+  "noAck": [
+    "Delivery unconfirmed. Contact family directly.",
+    "पुष्टि नहीं हुई। परिवार से संपर्क करें।",
+    "అందినట్లు నిర్ధారణ లేదు. కుటుంబాన్ని సంప్రదించండి."
+  ],
+  "check": [
+    "Contact your family member using a trusted number.",
+    "परिचित नंबर पर परिवार को कॉल करें।",
+    "తెలిసిన నంబరుతో కుటుంబ సభ్యునికి కాల్ చేయండి."
+  ],
+  "low": [
+    "No obvious red flags",
+    "कोई स्पष्ट खतरा नहीं दिखा",
+    "స్పష్టమైన ప్రమాద సూచనలు లేవు"
+  ],
+  "mid": [
+    "Caution • verify first",
+    "सावधान • पहले जाँचें",
+    "జాగ్రత్త • ముందు తనిఖీ చేయండి"
+  ],
+  "high": [
+    "High risk • possible scam",
+    "बड़ा खतरा • संभावित धोखाधड़ी",
+    "అధిక ప్రమాదం • మోసం కావచ్చు"
+  ],
+  "safeAction": [
+    "Keep codes private. This does not prove the caller is genuine.",
+    "कोड निजी रखें। कॉल करने वाले की पहचान पक्की नहीं है।",
+    "కోడ్ ఎవరికీ చెప్పకండి. కాలర్ నిజమైన వ్యక్తి అని నిర్ధారణ కాలేదు."
+  ],
+  "bank": [
+    "Do not share your OTP. Hang up and use the bank’s official app or the number on your card.",
+    "ओटीपी न दें। कॉल काटें और बैंक के आधिकारिक ऐप या कार्ड पर लिखे नंबर से जाँचें।",
+    "ఓటీపీ చెప్పకండి. కాల్ కట్ చేసి బ్యాంక్ అధికారిక యాప్ లేదా కార్డుపై నంబరుతో తనిఖీ చేయండి."
+  ],
+  "action": [
+    "Hang up. Do not pay or share your screen. Call a trusted person.",
+    "कॉल काटें। पैसे न दें या स्क्रीन साझा न करें। किसी भरोसेमंद व्यक्ति को फ़ोन करें।",
+    "కాల్ కట్ చేయండి. డబ్బు ఇవ్వకండి, స్క్రీన్ పంచుకోకండి. నమ్మకమైన వ్యక్తికి కాల్ చేయండి."
+  ],
+  "MONEY": [
+    "Payment requested",
+    "पैसे माँगे गए",
+    "డబ్బు అడిగారు"
+  ],
+  "AUTHORITY": [
+    "Claim of police authority",
+    "पुलिस होने का दावा",
+    "పోలీసులమని చెప్పారు"
+  ],
+  "ACCOUNT": [
+    "Account verification",
+    "खाता सत्यापन",
+    "ఖాతా ధృవీకరణ"
+  ],
+  "OTP": [
+    "Private code or PIN requested",
+    "ओटीपी या पिन माँगा गया",
+    "ఓటీపీ లేదా పిన్ అడిగారు"
+  ],
+  "ARREST": [
+    "Arrest threat",
+    "गिरफ़्तारी की धमकी",
+    "అరెస్టు బెదిరింపు"
+  ],
+  "POLICE": [
+    "Police claim with pressure",
+    "पुलिस के नाम पर दबाव",
+    "పోలీసుల పేరుతో ఒత్తిడి"
+  ],
+  "KYC": [
+    "KYC or account restriction threat",
+    "केवाईसी या खाता बंद करने की धमकी",
+    "కేవైసీ లేదా ఖాతా నిలిపివేత బెదిరింపు"
+  ],
+  "TRANSFER": [
+    "Pressure to pay",
+    "भुगतान का दबाव",
+    "డబ్బు చెల్లించమని ఒత్తిడి"
+  ],
+  "ACCESS": [
+    "Device access requested",
+    "फ़ोन का नियंत्रण माँगा गया",
+    "ఫోన్ నియంత్రణ అడిగారు"
+  ],
+  "benchmark": [
+    "60 scripted transcripts • 20 scenarios per language. This tests text rules, not speech quality.",
+    "60 लिखित कॉल • हर भाषा में 20 उदाहरण। यह केवल लिखित पहचान की जाँच है।",
+    "60 లిఖిత కాల్స్ • ఒక్కో భాషలో 20. ఇది వచన పరీక్ష మాత్రమే."
+  ],
+  "accuracy": [
+    "Accuracy",
+    "सटीकता",
+    "ఖచ్చితత్వం"
+  ],
+  "false": [
+    "False alarms",
+    "गलत चेतावनी",
+    "తప్పుడు హెచ్చరికలు"
+  ],
+  "missed": [
+    "Missed",
+    "छूटे खतरे",
+    "గుర్తించని ప్రమాదాలు"
+  ],
+  "all": [
+    "Overall",
+    "कुल",
+    "మొత్తం"
+  ],
+  "text": [
+    "Check a message or URL",
+    "संदेश या लिंक जाँचें",
+    "సందేశం లేదా లింక్ తనిఖీ"
+  ],
+  "example": [
+    "Try a fictional example",
+    "उदाहरण आज़माएँ",
+    "ఉదాహరణ ప్రయత్నించండి"
+  ],
+  "scan": [
+    "Check message",
+    "संदेश जाँचें",
+    "సందేశం తనిఖీ"
+  ],
+  "blank": [
+    "Enter a message",
+    "संदेश लिखें",
+    "సందేశాన్ని నమోదు చేయండి"
+  ],
+  "timer": [
+    "Cue to alert",
+    "संकेत से चेतावनी",
+    "సంకేతం నుండి హెచ్చరిక"
+  ],
+  "alertTime": [
+    "Alert time",
+    "चेतावनी समय",
+    "హెచ్చరిక సమయం"
+  ],
+  "loginDone": [
+    "Signed in",
+    "लॉग इन हुआ",
+    "లాగిన్ అయ్యారు"
+  ],
+  "logoutDone": [
+    "Signed out",
+    "लॉग आउट हुआ",
+    "లాగ్ అవుట్ అయ్యారు"
+  ],
+  "rejected": [
+    "Denied",
+    "अस्वीकृत",
+    "తిరస్కరించబడింది"
+  ],
+  "logged": [
+    "Warning sent",
+    "चेतावनी भेजी गई",
+    "హెచ్చరిక పంపబడింది"
+  ],
+  "viewed": [
+    "Viewed audit",
+    "रिकॉर्ड देखा",
+    "రికార్డు చూశారు"
+  ],
+  "anonymous": [
+    "Unknown",
+    "अज्ञात",
+    "తెలియదు"
+  ],
+  "deviceSpeech": [
+    "Try Android offline English instead of the built-in model",
+    "वैकल्पिक • Android का ऑफ़लाइन इंजन इस्तेमाल करें",
+    "ఐచ్ఛికం • Android ఆఫ్‌లైన్ గుర్తింపును వాడండి"
+  ],
+  "checking": [
+    "Checking speech…",
+    "बात की जाँच जारी है…",
+    "మాటలను పరిశీలిస్తున్నాం…"
+  ],
+  "unclear": [
+    "Couldn’t verify. Try again with a clear full sentence.",
+    "जाँच नहीं हो सकी। पूरा वाक्य साफ़ बोलें।",
+    "నిర్ధారించలేకపోయాం. పూర్తి వాక్యం స్పష్టంగా చెప్పండి."
+  ],
+  "fallback": [
+    "Starting built-in English…",
+    "हिंदी मॉडल शुरू हो रहा है…",
+    "తెలుగు మోడల్ ప్రారంభమవుతోంది…"
+  ],
+  "provisional": [
+    "No clear warning yet • still listening",
+    "अभी कोई स्पष्ट संकेत नहीं • सुन रहे हैं",
+    "ఇంకా స్పష్టమైన హెచ్చరిక లేదు • వింటున్నాం"
+  ]
+}

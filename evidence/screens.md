@@ -1,0 +1,124 @@
+# Reconstructed states by file number
+
+These are code-based illustrations. System dialogs vary by Android version. The six supplied emulator photographs informed the dashboard and settings. Test inputs, history details, dates, code masks and message outcomes are illustrative. No live sending or URLhaus response is asserted.
+
+- 01  home
+- 02  consent
+- 03  routine
+- 04  caution
+- 05  warning
+- 06  family
+- 07  audit
+- 08  metrics
+- 09  hindi
+- 10  telugu
+- 11  guide
+- 12  dashboard inactive
+- 13  dashboard active
+- 14  dashboard analytics
+- 15  weekly activity example
+- 16  distribution and family example
+- 17  recent threats example
+- 18  empty home
+- 19  security scanner
+- 20  url checking
+- 21  url low
+- 22  url moderate
+- 23  url high
+- 24  url invalid
+- 25  urlhaus offline
+- 26  urlhaus no match example
+- 27  urlhaus match example
+- 28  sms entry
+- 29  sms safe
+- 30  sms suspicious
+- 31  sms dangerous
+- 32  sms warnings
+- 33  scan history
+- 34  expanded record
+- 35  clear scans
+- 36  empty history
+- 37  sms callbacks example
+- 38  clear emergency history
+- 39  trusted contacts
+- 40  sms permission off
+- 41  contact name validation
+- 42  contact number validation
+- 43  add contact
+- 44  contact added
+- 45  duplicate contact
+- 46  confirm sms
+- 47  sms permission dialog
+- 48  sms denied
+- 49  sms request example
+- 50  delete contact
+- 51  settings overview
+- 52  alert settings
+- 53  privacy and security
+- 54  app information
+- 55  about
+- 56  role selection
+- 57  senior login
+- 58  family login
+- 59  admin login
+- 60  connecting
+- 61  password rejected
+- 62  network error
+- 63  rate limited
+- 64  family restricted
+- 65  admin restricted
+- 66  family empty
+- 67  quick empty
+- 68  quick validation
+- 69  quick example
+- 70  quick otp
+- 71  quick delivery
+- 72  quick url
+- 73  quick edited
+- 74  monitor consent required
+- 75  monitor mic permission
+- 76  monitor offline engine
+- 77  monitor model loading
+- 78  monitor listening
+- 79  monitor no clear words
+- 80  monitor partial transcript
+- 81  monitor timer start
+- 82  monitor alert submitted
+- 83  monitor alert acknowledged
+- 84  monitor alert unconfirmed
+- 85  monitor stopped
+- 86  monitor engine error
+- 87  monitor voice pack error
+- 88  monitor android fallback
+- 89  hindi guide
+- 90  hindi centre
+- 91  telugu guide
+- 92  telugu centre
+- 93  english call entry
+- 94  english call listen
+- 95  english call paired
+- 96  english call high
+- 97  english pair
+- 98  english history
+- 99  english cleared
+- 100  english metrics
+- 101  english choose
+- 102  english draft
+- 103  english no contact
+- 104  pair code error
+- 105  wifi receiver
+- 106  wifi warning
+- 107  wifi stopped
+- 108  senior initial
+- 109  senior local only
+- 110  senior restricted
+- 111  receiver unavailable
+- 112  after one scan deleted
+- 113  after one sms deleted
+- 114  receiver blocked
+- 115  wifi no receipt
+- 116  draft unavailable
+- 117  pairing disabled
+- 118  settings sms not granted
+- 119  hindi quick check
+- 120  telugu quick check
