@@ -2,6 +2,8 @@
 
 # ScamShield for Android
 
+[![Cybersecurity: Scam detection](docs/badges/scam.svg)](ScamShield/app/src/main/java/com/theunstoppables/scamshield/CallRisk.java) [![URL risk analysis](docs/badges/links.svg)](ScamShield/app/src/main/java/com/theunstoppables/scamshield/detection/UrlAnalyzer.kt) [![TLS certificate pinning](docs/badges/tls.svg)](ScamShield/app/src/main/java/com/theunstoppables/scamshield/DemoClient.java) [![Wi-Fi alerts: AES-GCM](docs/badges/wifi.svg)](ScamShield/app/src/main/java/com/theunstoppables/scamshield/FamilyChannel.java) [![API role-based access](docs/badges/rbac.svg)](DemoServer/server.cjs) [![API rate limiting](docs/badges/limits.svg)](DemoServer/server.test.cjs)
+
 [![Android 8+](docs/badges/android.svg)](ScamShield/app/build.gradle.kts) [![Kotlin](docs/badges/kotlin.svg)](ScamShield/gradle/libs.versions.toml) [![Java 17](docs/badges/java.svg)](ScamShield/app/build.gradle.kts) [![Jetpack Compose](docs/badges/compose.svg)](ScamShield/app/src/main/java/com/theunstoppables/scamshield/ui/) [![Room with SQLite](docs/badges/room.svg)](ScamShield/app/src/main/java/com/theunstoppables/scamshield/data/) [![Vosk offline speech recognition](docs/badges/vosk.svg)](ScamShield/app/src/main/java/com/theunstoppables/scamshield/VoiceEngine.java) [![Node.js 24](docs/badges/node.svg)](DemoServer/server.cjs) [![Optional FastAPI service](docs/badges/fastapi.svg)](ScamShieldBackend/main.py) [![Security policy](docs/badges/security.svg)](SECURITY.md) [![MIT License](docs/badges/mit.svg)](LICENSE)
 
 [Atharv Padile](https://github.com/atharv-15p) 
