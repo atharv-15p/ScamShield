@@ -1,16 +1,48 @@
-# ScamShield | Android call warnings and family alerts
+![ScamShield — Scam warnings for seniors](docs/media/banner.png)
 
-**HackWithAditya 2026 · Phase 2 · HWA26-YMCE · The Unstoppables · v2.3**
+# ScamShield for Android
 
-A senior puts a consenting caller on speaker or plays a fictional recording near the listening phone. ScamShield transcribes speech locally, explains risk and gives one immediate action. The senior can share a warning category with a family member. Offline listening works without an account or server. Ordinary SIM audio is not intercepted. Keep the listening app in the foreground.
+**[Atharv P.](https://github.com/atharv-15p) — Independent maintainer**
 
-**Review navigation** — See the [full feature guide](#feature-guide-and-screen-map) and [120-screen index](evidence/screens.md).
+What should happen when someone claiming to be from a bank asks for a one-time password? ScamShield flags the request, explains why it matters and tells the listener to hang up and contact the bank independently. A reminder to keep the code private should leave the warning quiet.
 
-**Start with [the evidence](EVIDENCE.md)** or [the one-page architecture diagram](evidence/architecture.pdf). The call datasets, seven separate Kotlin scanner examples and raw console output are in [evidence](evidence/). The initial three-step guide can be replayed from the protection centre.
+[Watch the three-minute demo](https://github.com/atharv-15p/ScamShield/raw/refs/heads/main/docs/media/ScamShield.mp4) · [English captions](docs/media/ScamShield.srt) · [Android demo releases](https://github.com/atharv-15p/ScamShield/releases) · [Test results](EVIDENCE.md)
+
+## Try it offline
+
+Open **Listen offline** in English, Hindi or Telugu. With everyone's consent, allow microphone access and play a fictional recording from another device. Keep ScamShield open. The microphone hears nearby sound. The app has no direct access to the cellular audio stream.
+
+The offline listener needs no account or laptop. Family alerts require a matching server and app build. For your own two-phone demo, [build both together](#run-on-windows).
+
+## Inside the app
+
+| Protection centre | High-risk warning | Family alert | URL risk breakdown |
+| --- | --- | --- | --- |
+| ![Language and listening options](docs/media/screens/screen01.png) | ![Request for a private code](docs/media/screens/screen05.png) | ![Warning category on the family device](docs/media/screens/screen06.png) | ![Individual URL risk points](docs/media/screens/screen23.png) |
+
+The [120 illustrated screens](evidence/screens.md) and narrated walkthrough reconstruct the interface from project code and emulator photos. They use fictional data. See [the test record](EVIDENCE.md) for what the team verified.
+
+## What I maintain
+
+I now maintain ScamShield independently. My work includes integrating spoken scam warnings into the Android app. The listener checks partial and final transcripts, keeps the highest risk visible and gives the senior a specific next action. The family alert path shares a category only when the senior opts in.
+
+Explore the [Android implementation](ScamShield/app/src/main/java/com/theunstoppables/scamshield/), [family service](DemoServer/) and [feature guide](#feature-guide-and-screen-map).
+
+## How well did the rules perform?
+
+After tuning on 60 development scripts, the evaluation covered 60 additional written examples. The detector classified **56 of 60 correctly (93.3%)**, catching 26 of 30 scams with no false alarms among 30 genuine examples. The examples reflect prior knowledge of the rules.
+
+| Language | Correct | Accuracy |
+| --- | ---: | ---: |
+| English | 18/20 | 90% |
+| Hindi | 19/20 | 95% |
+| Telugu | 19/20 | 95% |
+
+These results measure text classification. Physical-phone testing still needs to establish audio accuracy, time to warning, uninterrupted ten-minute listening and two-device delivery. [Review the examples](evidence/additional.tsv) or [inspect the test output](evidence/checks.txt).
 
 ## Run on Windows
 
-Extract the whole archive, including hidden files, to a short local path such as C:\Shield. Work from the folder containing this README. Use JDK 17 with java, javac and keytool on PATH, Node.js 24 and Android Studio with SDK Platform 35, Build Tools and Platform Tools. Set JAVA_HOME to the JDK and ANDROID_HOME to your Android SDK. The first Android build requires network access to the Gradle distribution and Maven repositories. Android 8 or later is required. Allow space for Gradle and the three offline models.
+Clone the repository into a short path such as `C:\Shield` or extract the complete source archive there. Work from the folder containing this README. Use JDK 17 with java, javac and keytool on PATH, Node.js 24 and Android Studio with SDK Platform 35, Build Tools and Platform Tools. Set JAVA_HOME to the JDK and ANDROID_HOME to your Android SDK. The first Android build requires network access to the Gradle distribution and Maven repositories. Android 8 or later is required. Allow space for Gradle and the three offline models.
 
 **One-command setup** in PowerShell
 
@@ -41,15 +73,26 @@ For classifier timing and Java checks alone run `& ".\ScamShield\check-calls.cmd
 
 ## Architecture and data boundaries
 
-```text
-Consenting speaker -> AudioRecord -> Vosk -> CallRisk -> warning, vibration, speech
-                                              |
-                                 opt-in + high risk only
-                                              v
-            Senior -> pinned HTTPS -> Node.js :8790 <- Family polls and acknowledges
-                                          |
-                                    Admin audit
+```mermaid
+flowchart TD
+    subgraph Phone["Senior’s Android phone"]
+        A["Microphone with consent"] --> B["AudioRecord and offline Vosk"]
+        B --> C["CallRisk checks recent speech"]
+        C --> D["Visual warning, vibration and speech"]
+        C --> E{"High risk and sharing enabled?"}
+        E -->|No| F["Keep the result on the phone"]
+        Q["Quick check"] --> R["Local analysis without history"]
+        S["Dashboard URL and SMS scans"] --> T["Local Room history"]
+    end
+    E -->|Category only via pinned HTTPS| H["Node.js family service on trusted Wi-Fi"]
+    H -->|Alert summary| I["Family dashboard"]
+    I -->|Device receipt| H
+    H -->|Receipt status| D
+    H -->|Audit events| J["Administrator"]
+    S -. Optional URL lookup .-> K["FastAPI and URLhaus"]
 ```
+
+[Open the architecture PDF](evidence/architecture.pdf)
 
 | Location | Responsibility |
 | --- | --- |
@@ -72,13 +115,13 @@ The primary call path processes raw audio and short-lived transcript context in 
 
 The current Android flow uses Kotlin/Compose and Java with Vosk, local rules and Android TextToSpeech. The laptop service uses Node built-ins. Language coverage applies to the primary monitoring flow. The legacy dashboard remains English. Microphone quality, accents, noise and code-switching can change results. The detector does not establish caller identity. No automated police report or background push is claimed.
 
-The supplied checkout had no commits or remotes. The source archive preserves available Git metadata. No historical commits, contributor records or phase2-final tag were invented. The submission is source-only. Generate a matching APK locally. The narrated walkthrough and PNGs use labeled UI reconstructions with fictional values. See EVIDENCE.md for actual test scope. Codex assisted with implementation, testing, documentation and the reconstruction. Team members are Swaraj (lead), Atharv P., Saish and Atharv A.
+ScamShield began as a team project at HackWithAditya 2026 (HWA26-YMCE). Codex assisted with implementation, testing, documentation and interface reconstructions.
 
 ## Feature guide and screen map
 
 The photo references show **Team dashboard**, a second interface inside the Android app. From the multilingual protection centre, choose **Team dashboard • English**. Its fixed bottom bar opens Home, Alerts, Family or Settings. The top **Live call analysis** shortcut opens the separate English listener. **Open Live Detection** inside Home opens the URL and SMS scanners. These controls lead to different tools.
 
-The portal's screenshots.zip contains 120 numbered PNG reconstructions. [The screen index](evidence/screens.md) maps every image. The index is also useful when reviewing the code without a phone. Labels and layouts follow the source and supplied photos. Scrolled views, permissions, network responses and history entries are illustrative. Reused destinations such as Back and Cancel return to the earlier view.
+The [gallery](docs/media/screens/) contains 120 numbered PNG reconstructions. [The screen index](evidence/screens.md) maps every image. The index is also useful when reviewing the code without a phone. Labels and layouts follow the source and supplied photos. Scrolled views, permissions, network responses and history entries are illustrative. Reused destinations such as Back and Cancel return to the earlier view.
 
 | Open or select | What to try | PNG numbers |
 | --- | --- | --- |
@@ -95,7 +138,7 @@ The portal's screenshots.zip contains 120 numbered PNG reconstructions. [The scr
 | Open SMS Detection | Paste fictional text, analyze it and review a low, suspicious or dangerous finding | 28–32 |
 | Alerts | Expand and collapse details. Delete one record or confirm clearing all. Scan history and emergency SMS events have separate controls | 33–38, 112–113 |
 | Family | Validate name and number, reject duplicates, add or remove a contact, review the emergency SMS prompt and permission flow | 39–50 |
-| Settings | Check protection limitations, SMS permission, delivery information, privacy, storage, app details and team credits | 51–55, 118 |
+| Settings | Check protection limitations, SMS permission, delivery information, privacy, storage, app information | 51–55, 118 |
 | Top shortcut → Live call analysis | Start the English-only listener, inspect pairing, metrics and memory-only history. Review a draft, choose a contact or cancel | 93–104, 116–117 |
 | Receive family alerts | Keep the private receiver open, pair, check a warning, stop receiving or handle a missing receipt | 105–107, 111, 114–115 |
 

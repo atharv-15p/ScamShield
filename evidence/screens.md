@@ -2,123 +2,123 @@
 
 These are code-based illustrations. System dialogs vary by Android version. The six supplied emulator photographs informed the dashboard and settings. Test inputs, history details, dates, code masks and message outcomes are illustrative. No live sending or URLhaus response is asserted.
 
-- 01  home
-- 02  consent
-- 03  routine
-- 04  caution
-- 05  warning
-- 06  family
-- 07  audit
-- 08  metrics
-- 09  hindi
-- 10  telugu
-- 11  guide
-- 12  dashboard inactive
-- 13  dashboard active
-- 14  dashboard analytics
-- 15  weekly activity example
-- 16  distribution and family example
-- 17  recent threats example
-- 18  empty home
-- 19  security scanner
-- 20  url checking
-- 21  url low
-- 22  url moderate
-- 23  url high
-- 24  url invalid
-- 25  urlhaus offline
-- 26  urlhaus no match example
-- 27  urlhaus match example
-- 28  sms entry
-- 29  sms safe
-- 30  sms suspicious
-- 31  sms dangerous
-- 32  sms warnings
-- 33  scan history
-- 34  expanded record
-- 35  clear scans
-- 36  empty history
-- 37  sms callbacks example
-- 38  clear emergency history
-- 39  trusted contacts
-- 40  sms permission off
-- 41  contact name validation
-- 42  contact number validation
-- 43  add contact
-- 44  contact added
-- 45  duplicate contact
-- 46  confirm sms
-- 47  sms permission dialog
-- 48  sms denied
-- 49  sms request example
-- 50  delete contact
-- 51  settings overview
-- 52  alert settings
-- 53  privacy and security
-- 54  app information
-- 55  about
-- 56  role selection
-- 57  senior login
-- 58  family login
-- 59  admin login
-- 60  connecting
-- 61  password rejected
-- 62  network error
-- 63  rate limited
-- 64  family restricted
-- 65  admin restricted
-- 66  family empty
-- 67  quick empty
-- 68  quick validation
-- 69  quick example
-- 70  quick otp
-- 71  quick delivery
-- 72  quick url
-- 73  quick edited
-- 74  monitor consent required
-- 75  monitor mic permission
-- 76  monitor offline engine
-- 77  monitor model loading
-- 78  monitor listening
-- 79  monitor no clear words
-- 80  monitor partial transcript
-- 81  monitor timer start
-- 82  monitor alert submitted
-- 83  monitor alert acknowledged
-- 84  monitor alert unconfirmed
-- 85  monitor stopped
-- 86  monitor engine error
-- 87  monitor voice pack error
-- 88  monitor android fallback
-- 89  hindi guide
-- 90  hindi centre
-- 91  telugu guide
-- 92  telugu centre
-- 93  english call entry
-- 94  english call listen
-- 95  english call paired
-- 96  english call high
-- 97  english pair
-- 98  english history
-- 99  english cleared
-- 100  english metrics
-- 101  english choose
-- 102  english draft
-- 103  english no contact
-- 104  pair code error
-- 105  wifi receiver
-- 106  wifi warning
-- 107  wifi stopped
-- 108  senior initial
-- 109  senior local only
-- 110  senior restricted
-- 111  receiver unavailable
-- 112  after one scan deleted
-- 113  after one sms deleted
-- 114  receiver blocked
-- 115  wifi no receipt
-- 116  draft unavailable
-- 117  pairing disabled
-- 118  settings sms not granted
-- 119  hindi quick check
-- 120  telugu quick check
+- [01  home](../docs/media/screens/screen01.png)
+- [02  consent](../docs/media/screens/screen02.png)
+- [03  routine](../docs/media/screens/screen03.png)
+- [04  caution](../docs/media/screens/screen04.png)
+- [05  warning](../docs/media/screens/screen05.png)
+- [06  family](../docs/media/screens/screen06.png)
+- [07  audit](../docs/media/screens/screen07.png)
+- [08  metrics](../docs/media/screens/screen08.png)
+- [09  hindi](../docs/media/screens/screen09.png)
+- [10  telugu](../docs/media/screens/screen10.png)
+- [11  guide](../docs/media/screens/screen11.png)
+- [12  dashboard inactive](../docs/media/screens/screen12.png)
+- [13  dashboard active](../docs/media/screens/screen13.png)
+- [14  dashboard analytics](../docs/media/screens/screen14.png)
+- [15  weekly activity example](../docs/media/screens/screen15.png)
+- [16  distribution and family example](../docs/media/screens/screen16.png)
+- [17  recent threats example](../docs/media/screens/screen17.png)
+- [18  empty home](../docs/media/screens/screen18.png)
+- [19  security scanner](../docs/media/screens/screen19.png)
+- [20  url checking](../docs/media/screens/screen20.png)
+- [21  url low](../docs/media/screens/screen21.png)
+- [22  url moderate](../docs/media/screens/screen22.png)
+- [23  url high](../docs/media/screens/screen23.png)
+- [24  url invalid](../docs/media/screens/screen24.png)
+- [25  urlhaus offline](../docs/media/screens/screen25.png)
+- [26  urlhaus no match example](../docs/media/screens/screen26.png)
+- [27  urlhaus match example](../docs/media/screens/screen27.png)
+- [28  sms entry](../docs/media/screens/screen28.png)
+- [29  sms safe](../docs/media/screens/screen29.png)
+- [30  sms suspicious](../docs/media/screens/screen30.png)
+- [31  sms dangerous](../docs/media/screens/screen31.png)
+- [32  sms warnings](../docs/media/screens/screen32.png)
+- [33  scan history](../docs/media/screens/screen33.png)
+- [34  expanded record](../docs/media/screens/screen34.png)
+- [35  clear scans](../docs/media/screens/screen35.png)
+- [36  empty history](../docs/media/screens/screen36.png)
+- [37  sms callbacks example](../docs/media/screens/screen37.png)
+- [38  clear emergency history](../docs/media/screens/screen38.png)
+- [39  trusted contacts](../docs/media/screens/screen39.png)
+- [40  sms permission off](../docs/media/screens/screen40.png)
+- [41  contact name validation](../docs/media/screens/screen41.png)
+- [42  contact number validation](../docs/media/screens/screen42.png)
+- [43  add contact](../docs/media/screens/screen43.png)
+- [44  contact added](../docs/media/screens/screen44.png)
+- [45  duplicate contact](../docs/media/screens/screen45.png)
+- [46  confirm sms](../docs/media/screens/screen46.png)
+- [47  sms permission dialog](../docs/media/screens/screen47.png)
+- [48  sms denied](../docs/media/screens/screen48.png)
+- [49  sms request example](../docs/media/screens/screen49.png)
+- [50  delete contact](../docs/media/screens/screen50.png)
+- [51  settings overview](../docs/media/screens/screen51.png)
+- [52  alert settings](../docs/media/screens/screen52.png)
+- [53  privacy and security](../docs/media/screens/screen53.png)
+- [54  app information](../docs/media/screens/screen54.png)
+- [55  about](../docs/media/screens/screen55.png)
+- [56  role selection](../docs/media/screens/screen56.png)
+- [57  senior login](../docs/media/screens/screen57.png)
+- [58  family login](../docs/media/screens/screen58.png)
+- [59  admin login](../docs/media/screens/screen59.png)
+- [60  connecting](../docs/media/screens/screen60.png)
+- [61  password rejected](../docs/media/screens/screen61.png)
+- [62  network error](../docs/media/screens/screen62.png)
+- [63  rate limited](../docs/media/screens/screen63.png)
+- [64  family restricted](../docs/media/screens/screen64.png)
+- [65  admin restricted](../docs/media/screens/screen65.png)
+- [66  family empty](../docs/media/screens/screen66.png)
+- [67  quick empty](../docs/media/screens/screen67.png)
+- [68  quick validation](../docs/media/screens/screen68.png)
+- [69  quick example](../docs/media/screens/screen69.png)
+- [70  quick otp](../docs/media/screens/screen70.png)
+- [71  quick delivery](../docs/media/screens/screen71.png)
+- [72  quick url](../docs/media/screens/screen72.png)
+- [73  quick edited](../docs/media/screens/screen73.png)
+- [74  monitor consent required](../docs/media/screens/screen74.png)
+- [75  monitor mic permission](../docs/media/screens/screen75.png)
+- [76  monitor offline engine](../docs/media/screens/screen76.png)
+- [77  monitor model loading](../docs/media/screens/screen77.png)
+- [78  monitor listening](../docs/media/screens/screen78.png)
+- [79  monitor no clear words](../docs/media/screens/screen79.png)
+- [80  monitor partial transcript](../docs/media/screens/screen80.png)
+- [81  monitor timer start](../docs/media/screens/screen81.png)
+- [82  monitor alert submitted](../docs/media/screens/screen82.png)
+- [83  monitor alert acknowledged](../docs/media/screens/screen83.png)
+- [84  monitor alert unconfirmed](../docs/media/screens/screen84.png)
+- [85  monitor stopped](../docs/media/screens/screen85.png)
+- [86  monitor engine error](../docs/media/screens/screen86.png)
+- [87  monitor voice pack error](../docs/media/screens/screen87.png)
+- [88  monitor android fallback](../docs/media/screens/screen88.png)
+- [89  hindi guide](../docs/media/screens/screen89.png)
+- [90  hindi centre](../docs/media/screens/screen90.png)
+- [91  telugu guide](../docs/media/screens/screen91.png)
+- [92  telugu centre](../docs/media/screens/screen92.png)
+- [93  english call entry](../docs/media/screens/screen93.png)
+- [94  english call listen](../docs/media/screens/screen94.png)
+- [95  english call paired](../docs/media/screens/screen95.png)
+- [96  english call high](../docs/media/screens/screen96.png)
+- [97  english pair](../docs/media/screens/screen97.png)
+- [98  english history](../docs/media/screens/screen98.png)
+- [99  english cleared](../docs/media/screens/screen99.png)
+- [100  english metrics](../docs/media/screens/screen100.png)
+- [101  english choose](../docs/media/screens/screen101.png)
+- [102  english draft](../docs/media/screens/screen102.png)
+- [103  english no contact](../docs/media/screens/screen103.png)
+- [104  pair code error](../docs/media/screens/screen104.png)
+- [105  wifi receiver](../docs/media/screens/screen105.png)
+- [106  wifi warning](../docs/media/screens/screen106.png)
+- [107  wifi stopped](../docs/media/screens/screen107.png)
+- [108  senior initial](../docs/media/screens/screen108.png)
+- [109  senior local only](../docs/media/screens/screen109.png)
+- [110  senior restricted](../docs/media/screens/screen110.png)
+- [111  receiver unavailable](../docs/media/screens/screen111.png)
+- [112  after one scan deleted](../docs/media/screens/screen112.png)
+- [113  after one sms deleted](../docs/media/screens/screen113.png)
+- [114  receiver blocked](../docs/media/screens/screen114.png)
+- [115  wifi no receipt](../docs/media/screens/screen115.png)
+- [116  draft unavailable](../docs/media/screens/screen116.png)
+- [117  pairing disabled](../docs/media/screens/screen117.png)
+- [118  settings sms not granted](../docs/media/screens/screen118.png)
+- [119  hindi quick check](../docs/media/screens/screen119.png)
+- [120  telugu quick check](../docs/media/screens/screen120.png)
