@@ -2,7 +2,7 @@
 
 # ScamShield for Android
 
-**[Atharv P.](https://github.com/atharv-15p) — Independent maintainer**
+**[Atharv Padile](https://github.com/atharv-15p) **
 
 What should happen when someone claiming to be from a bank asks for a one-time password? ScamShield flags the request, explains why it matters and tells the listener to hang up and contact the bank independently. A reminder to keep the code private should leave the warning quiet.
 
